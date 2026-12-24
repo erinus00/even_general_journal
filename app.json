@@ -1,0 +1,22 @@
+{
+  "package_id": "com.erinus00.generaljournal",
+  "name": "일반 저널 감염",
+  "version": "0.1.0",
+  "edition": "202601",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "최신 논문 목록을 가져오고, 자세히 정리 요청한 논문(PMID)을 Muse에게 전달합니다.",
+      "whitelist": [
+        "https://ntfy.envs.net",
+        "https://erinus00.github.io"
+      ]
+    }
+  ],
+  "supported_languages": [
+    "ko",
+    "en"
+  ]
+}
