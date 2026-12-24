@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-12-24",
+  "source": "PubMed E-utilities, general journals infection filter, edat last 14 days to 2026-12-24; Atlas for Health (PMID 43198584) excluded manually as not infection-focused",
+  "articles": [
+    {
+      "pmid": "43222711",
+      "journal": "Ann Intern Med",
+      "pubDate": "2026-12-22",
+      "titleEn": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.",
+      "titleKo": "60세 이상 성인에서 RSV 백신의 응급실 방문·입원 예방 효과 (2개 시즌)",
+      "summaryKo": {
+        "purpose": "RSV 백신의 보호 지속 기간과 2024-2025 시즌 권고 변경 후 효과 평가",
+        "design": "미국 8개 주 전자의무기록, 검사음성 대조 설계, 응급실 101,671건·입원 83,760건",
+        "result": "백신효과 응급실 60%, 입원 61%, 중증질환 70%. 접종 365일 초과 시 응급실 38%·입원 42%로 감소했으나 2개 시즌 내내 보호 유지"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222711/",
+      "doi": "10.7326/ANNALS-26-02683",
+      "detailKo": "목적: 60세 이상에서 RSV 백신효과의 지속성과 권고 변경 후 효과를 평가했다.\n방법: 미국 6개 네트워크 전자의무기록으로 2023년 10월-2025년 3월 두 시즌, 검사음성 대조 설계로 분석했다.\n결과: 백신효과는 RSV 관련 응급실 방문 60%, 입원 61%, 중증질환 70%였다. 접종 후 시간이 지날수록 효과가 줄었고, 365일 초과 시 응급실 38%, 입원 42%였다. 2024-2025 시즌 입원 예방효과는 81%였다.\n의의: 효과가 약해지긴 하지만 두 시즌 동안 보호가 유지돼, 재접종 간격을 정하려면 지속적인 효과 모니터링이 필요하다."
+    },
+    {
+      "pmid": "43227971",
+      "journal": "J Korean Med Sci",
+      "pubDate": "2026-12-21",
+      "titleEn": "Real-World Outcomes of Letermovir Prophylaxis in Allogeneic Hematopoietic Stem Cell Transplantation: Implications for Extended Prophylaxis Strategies.",
+      "titleKo": "동종 조혈모세포이식에서 레테르모비르 예방요법의 실제 결과와 연장 예방 전략",
+      "summaryKo": {
+        "purpose": "레테르모비르 예방 종료 후 후기 CMV 감염의 시점과 규모 파악",
+        "design": "CMV 혈청양성 이식 환자 215명 후향 분석, 주 1회 항원혈증 모니터링",
+        "result": "임상적으로 유의한 CMV 감염 누적발생률 100일 4.4%에서 200일 13.5%로 증가, 대부분 예방 종료 후 발생. 고위험군 18.6% 대 저위험군 2.8%"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227971/",
+      "doi": "10.3346/jkms.2026.41.e330",
+      "detailKo": "목적: 표준 100일 레테르모비르 예방 후 후기 CMV 위험을 실제 자료로 평가했다.\n방법: 2020-2024년 동종 조혈모세포이식 후 레테르모비르를 받은 CMV 혈청양성 환자 215명을 후향 분석했다.\n결과: 임상적으로 유의한 CMV 감염은 100일 4.4%, 200일 13.5%였고 대부분 100-200일 사이에 발생했다. 고위험군은 18.6%로 저위험군 2.8%보다 높았고, 예방 종료 후에는 급성 이식편대숙주병이 주요 위험인자였다.\n의의: 표준 예방 종료 후에도 후기 CMV 위험이 커서, 고위험군과 급성 이식편대숙주병 환자에서는 위험도별 연장 예방 전략이 필요하다."
+    },
+    {
+      "pmid": "43198585",
+      "journal": "Lancet",
+      "pubDate": "2026-12-16",
+      "titleEn": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.",
+      "titleKo": "유방 재건 후 보형물 감염 예방을 위한 국소 항생제 세척 대 생리식염수 (BREAST-AB)",
+      "summaryKo": {
+        "purpose": "수술 중 3제 항생제 보형물 세척이 보형물 제거를 줄이는지 평가",
+        "design": "덴마크 6개 대학병원, 여성 1,007명, 다기관 이중눈가림 무작위시험",
+        "result": "180일 내 보형물 제거 조정 오즈비 0.64, 절대위험 감소 3.7%포인트. 사망 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198585/",
+      "doi": "10.1016/S0140-6736(26)02283-X",
+      "detailKo": "목적: 유방 재건 수술 중 젠타마이신·세파졸린·반코마이신 세척이 보형물 제거를 줄이는지 평가했다.\n방법: 덴마크 6개 대학병원에서 보형물 기반 재건을 받는 여성 1,007명을 항생제 세척과 생리식염수 위약으로 무작위 배정했다. 전원 전신 항생제 예방요법을 받았다.\n결과: 180일 내 모든 원인 보형물 제거의 조정 오즈비는 0.64, 절대위험 감소는 3.7%포인트였다. 사망은 없었다.\n의의: 국소 3제 항생제 세척이 보형물 제거를 유의하게 줄였다."
+    },
+    {
+      "pmid": "43198583",
+      "journal": "Lancet",
+      "pubDate": "2026-12-16",
+      "titleEn": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+      "titleKo": "중증 인플루엔자 환자에서 오셀타미비르 (REMAP-CAP)",
+      "summaryKo": {
+        "purpose": "중환자 인플루엔자에서 오셀타미비르 5일·10일 치료가 무치료보다 나은지 평가",
+        "design": "18개국 139개 기관, 장기보조 받는 12세 이상 442명, 적응형 플랫폼 무작위시험",
+        "result": "90일 사망률 무치료 14%, 5일군 20%, 10일군 19%. 조정 오즈비 약 2.1로 해로움 신호, 모집 조기 중단"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198583/",
+      "doi": "10.1016/S0140-6736(26)02249-X",
+      "detailKo": "목적: 중증 인플루엔자 환자에서 오셀타미비르의 효능을 무작위시험으로 평가했다.\n방법: REMAP-CAP 플랫폼에서 장기보조를 받는 12세 이상 442명을 오셀타미비르 5일, 10일, 무치료로 배정했다.\n결과: 90일 사망률은 무치료 14%, 5일군 20%, 10일군 19%였다. 조정 오즈비는 각각 2.13과 2.17로 무치료가 유리했고, 해로움의 사후확률은 98%였다. 열등성 기준에 도달해 모집이 중단됐다.\n의의: 중환자에서는 오셀타미비르가 효과가 없었고 오히려 해로울 수 있다는 신호가 나왔다."
+    },
+    {
+      "pmid": "43194697",
+      "journal": "J Korean Med Sci",
+      "pubDate": "2026-12-14",
+      "titleEn": "Effectiveness of Nirsevimab in High-Risk Children Under 24 Months for Prevention of Respiratory Syncytial Virus Infection: A Systematic Review and Meta-Analysis.",
+      "titleKo": "24개월 미만 고위험 소아에서 RSV 예방 니르세비맙 효과: 체계적 문헌고찰·메타분석",
+      "summaryKo": {
+        "purpose": "고위험 영유아에서 니르세비맙의 실제 예방효과 종합",
+        "design": "7개 연구, 고위험 소아 22,418명 메타분석 (미숙아 89.4%)",
+        "result": "RSV 하기도감염·입원 예방효과 71.9%, RSV 입원 72.4%"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194697/",
+      "doi": "10.3346/jkms.2026.41.e317",
+      "detailKo": "목적: 24개월 미만 고위험 소아에서 지속형 단클론항체 니르세비맙의 실제 효과를 평가했다.\n방법: 2025년 8월까지 4개 데이터베이스를 검색해 7개 연구, 22,418명을 메타분석했다.\n결과: RSV 관련 하기도감염 또는 입원 예방효과는 71.9%, RSV 입원 예방효과는 72.4%였다. 미숙아에서는 67.8%였다.\n의의: 고위험 영유아에서 니르세비맙이 RSV 입원을 크게 줄여 예방 전략에 포함할 근거가 된다."
+    },
+    {
+      "pmid": "43194693",
+      "journal": "J Korean Med Sci",
+      "pubDate": "2026-12-14",
+      "titleEn": "Seroepidemiology Study of Measles, Mumps, and Rubella in the Seoul Metropolitan Area, Republic of Korea, 2023.",
+      "titleKo": "수도권 홍역·볼거리·풍진 혈청역학 연구 (2023년)",
+      "summaryKo": {
+        "purpose": "코로나19 유행 후 홍역·볼거리·풍진 인구 면역 변화와 취약 연령 파악",
+        "design": "2023년 7-10월 건강검진 잔여혈청 995검체, 연령별 균등 수집",
+        "result": "IgG 양성률 홍역 94%, 볼거리 88%, 풍진 93%. 홍역은 20-24세 80%로 낮음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194693/",
+      "doi": "10.3346/jkms.2026.41.e311",
+      "detailKo": "목적: 코로나19 이후 홍역·볼거리·풍진 혈청양성률 변화와 취약 연령군을 파악했다.\n방법: 2023년 7-10월 수도권 건강검진 잔여혈청 995검체를 연령대별로 분석했다.\n결과: 전체 양성률은 홍역 94%, 볼거리 88%, 풍진 93%였다. 홍역은 15-29세, 볼거리는 30-44세, 풍진은 35-44세에서 낮았다.\n의의: 활동이 많은 젊은 성인층의 면역 공백이 확인돼 표적 예방접종과 조기 진단 인식 제고가 필요하다."
+    },
+    {
+      "pmid": "43181264",
+      "journal": "Lancet",
+      "pubDate": "2026-12-13",
+      "titleEn": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+      "titleKo": "겸상적혈구빈혈 소아 말라리아 예방: 주 1회 디하이드로아르테미시닌-피페라퀸 대 설폰아미드 (H-PRIME)",
+      "summaryKo": {
+        "purpose": "겸상적혈구빈혈 소아에서 말라리아 예방약 비교",
+        "design": "우간다 동부, 1-10세 1,795명, 3상 요인설계 무작위시험, 중앙 추적 21개월",
+        "result": "말라리아 관련 입원 100인년당 7 대 16건, 위험비 0.45. 전체 입원도 감소, 사망 차이 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
+      "doi": "10.1016/S0140-6736(26)02410-4",
+      "detailKo": "목적: 겸상적혈구빈혈 소아에서 주 1회 디하이드로아르테미시닌-피페라퀸과 월 1회 설파독신-피리메타민의 말라리아 예방 효과를 비교했다.\n방법: 우간다 동부에서 1-10세 소아 1,795명을 무작위 배정한 3상 요인설계 시험이다.\n결과: 말라리아 관련 입원은 100인년당 7건 대 16건으로 위험비 0.45였고, 전체 입원도 줄었다. 사망률 차이는 없었다. 효능으로 말라리아 예방 배정은 조기 중단됐다.\n의의: 주 1회 요법이 표준 월 1회 요법보다 말라리아 입원을 절반 이하로 줄였다."
+    }
+  ]
+}
