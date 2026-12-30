@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-24",
-  "source": "PubMed E-utilities, general journals infection filter, edat last 14 days to 2026-12-24; Atlas for Health (PMID 43198584) excluded manually as not infection-focused",
+  "generatedAt": "2026-12-31",
+  "source": "PubMed E-utilities, general journals infection filter; updated 2026-12-31 KST check (edat 2026-12-28 to 2026-12-30), 2 new JKMS articles added",
   "articles": [
+    {
+      "pmid": "43256831",
+      "journal": "J Korean Med Sci",
+      "pubDate": "2026-12-28",
+      "titleEn": "Seasonal Circulation of Enterovirus D68 in Korean Children, 2023-2025.",
+      "titleKo": "한국 소아에서 엔테로바이러스 D68의 계절적 유행, 2023-2025",
+      "summaryKo": {
+        "purpose": "일상 다중 PCR로 형별 확인이 어려운 한국에서 EV-D68의 유행 양상과 임상상 파악",
+        "design": "한국 3개 의뢰병원 관찰연구, 2023년 7월-2025년 12월 하기도감염 소아·청소년 중 HRV/EV 또는 EV 양성 잔여 호흡기 검체를 RT-PCR·Sanger 염기서열분석으로 형별 확인",
+        "result": "EV-D68는 Allplex EV 양성 27건 중 11건(40.7%), FilmArray HRV/EV 양성 53건 중 3건(5.7%)에서 검출됐고 매년 7-10월에 집중됐다. 양성 소아 중앙연령 7.5세, 기저질환 71.4%, 호흡곤란 92.9%, 천명 71.4%, 호흡보조 필요 92.9%였으며 중앙 580일 추적에서 급성 이완성 척수염은 없었다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256831/",
+      "doi": "10.3346/jkms.2026.41.e334",
+      "detailKo": "목적: 소아 중증 호흡기질환의 신종 원인인 엔테로바이러스 D68(EV-D68)의 한국 내 역학을 파악했다. 일상 다중 PCR은 형별 확인을 제공하지 않는 경우가 많다.\n방법: 한국 3개 의뢰병원에서 2023년 7월-2025년 12월 하기도감염으로 내원해 다중 호흡기 바이러스 PCR을 받은 소아·청소년 중 FilmArray HRV/EV 양성 또는 Allplex EV 양성인 경우의 잔여 호흡기 검체를 모아, VP1 부위와 5' 비번역부위를 표적으로 RT-PCR 후 양방향 Sanger 염기서열분석으로 형을 확인했다.\n결과: EV-D68는 Allplex EV 양성 27건 중 11건(40.7%), FilmArray HRV/EV 양성 53건 중 3건(5.7%)에서 검출됐다. 검출은 매년 늦여름-초가을(7-10월)에 집중됐다. EV-D68 양성 소아의 중앙연령은 7.5세(사분위범위 3.0-12.0), 71.4%가 기저질환이 있었고 호흡곤란 92.9%, 천명 71.4%, 호흡보조 필요 92.9%였다. 중앙 580일(사분위범위 249-873) 추적에서 급성 이완성 척수염은 관찰되지 않았다.\n의의: EV-D68는 2023-2025년 한국에서 매년 작은 계절성 유행을 반복했고 주로 천명을 동반한 호흡기질환으로 나타났다. 특히 7-10월에는 Allplex EV 양성 검체에 반사적 유전자형 검사를 하면 감시와 질병부담 추정을 개선할 수 있다."
+    },
+    {
+      "pmid": "43256830",
+      "journal": "J Korean Med Sci",
+      "pubDate": "2026-12-28",
+      "titleEn": "Interim Estimates of Influenza Vaccine Effectiveness Among Adults in the Republic of Korea During the 2025-2026 Season Dominated by Antigenically Drifted A(H3N2) Subclade K Viruses.",
+      "titleKo": "항원변이 A(H3N2) subclade K가 우세한 2025-2026 시즌 한국 성인 인플루엔자 백신효과 중간추정",
+      "summaryKo": {
+        "purpose": "조기 시작되고 항원변이 A(H3N2) subclade K가 우세한 2025-2026 시즌에 계절 인플루엔자 백신의 실제 효과 평가",
+        "design": "한국 8개 3차병원 다기관 병원기반 중간분석, 2025년 11월 1일-12월 31일 인플루엔자 유사질환으로 내원한 18세 이상 성인, 검사음성 대조 설계",
+        "result": "보정 백신효과는 전체 -15.7%(95% 신뢰구간 -42.5~6.1), 인플루엔자 A -15.4%(-42.4~6.5), B 40.5%(-27.5~72.3)였다. 연령군별 유의한 차이는 없었고 인플루엔자 관련 중증 결과에 대한 유의한 보호도 확인되지 않았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256830/",
+      "doi": "10.3346/jkms.2026.41.e329",
+      "detailKo": "목적: 이례적으로 일찍 시작되고 항원변이 A(H3N2) subclade K 바이러스가 우세한 2025-2026 시즌 한국에서 계절 인플루엔자 백신의 실제 효과를 평가했다.\n방법: 8개 3차병원에서 2025년 11월 1일-12월 31일 인플루엔자 유사질환으로 내원한 18세 이상 성인을 대상으로 검사음성 대조 설계의 다기관 병원기반 중간분석을 했다.\n결과: 전체 보정 백신효과는 -15.7%(95% 신뢰구간 -42.5~6.1), 인플루엔자 A에 대해 -15.4%(-42.4~6.5), B에 대해 40.5%(-27.5~72.3)였다. 백신효과는 연령군별로 유의하게 다르지 않았고, 인플루엔자 관련 중증 결과에 대한 통계적으로 유의한 보호도 관찰되지 않았다. 실험실 감시에서는 A(H3N2)가 우세했고 항원 불일치 subclade K 변이가 유행주의 대부분을 차지했다.\n의의: 항원변이 subclade K가 우세한 조기 시즌에 2025-2026 계절 백신의 실제 효과는 제한적이었다. 신속한 항원변이 시기에는 적시의 효과 평가, 강화된 바이러스 감시, 적응형 접종 정책이 필요하다."
+    },
     {
       "pmid": "43222711",
       "journal": "Ann Intern Med",
